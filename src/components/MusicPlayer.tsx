@@ -53,7 +53,7 @@ export default function MusicPlayer({
 
   // Create audio element once on mount
   useEffect(() => {
-    const audio = new Audio('/audio/ranjana.mp3');
+    const audio = new Audio('/audio/ranjana_song.mp3');
     audio.loop = true;       // loop infinitely
     audio.volume = 0.75;
     audio.preload = 'auto';
