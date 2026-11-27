@@ -45,8 +45,8 @@ const notoGujarati = Hind_Vadodara({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: "Siddharth & Khushi — Engagement Invitation",
-  description: "Singh Family warmly invites you to celebrate the engagement of Siddharth & Khushi.",
+  title: "Siddharth & Vartika — Engagement Invitation",
+  description: "Singh Family warmly invites you to celebrate the engagement of Siddharth & Vartika.",
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     apple: '/favicon.png',
   },
   openGraph: {
-    title: "Siddharth & Khushi — Engagement 💍",
-    description: "Singh Family invites you to celebrate the engagement of Siddharth & Khushi! Monday, 7th December 2026 · Atithi Restaurant and Banquet, Vapi",
+    title: "Siddharth & Vartika — Engagement 💍",
+    description: "Singh Family invites you to celebrate the engagement of Siddharth & Vartika! Monday, 7th December 2026 · Atithi Restaurant and Banquet, Vapi",
     type: "website",
     images: [{ url: '/favicon.png', width: 512, height: 512, alt: 'Engagement Ring' }],
   },
